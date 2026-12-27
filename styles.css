@@ -23,3 +23,57 @@
 @media(max-width:700px){.drive-window{min-height:190px;grid-template-columns:94px 1fr}.drive-content{padding:18px 12px}.drive-sidebar{padding:16px 9px}}
 
 .contact-icon-link{gap:11px}.contact-icon-link i{font-size:17px;line-height:1}.contact-icon-link .fa-whatsapp{font-size:19px}
+
+
+/* Personal, editorial finish */
+:root{color-scheme:dark}
+body{background:#12130f;color:#eeeae0;font-family:"DM Sans",sans-serif}
+.site-header{background:rgba(18,19,15,.94);border-bottom-color:#e8e2d51a}
+.brand{letter-spacing:-.8px}
+.brand-mark{border-radius:2px;background:#d1dc9b}
+.accent{color:#d1dc9b}
+.hero{min-height:620px;padding-top:120px;padding-bottom:105px}
+.hero h1{max-width:900px;font-size:clamp(46px,6.5vw,78px);letter-spacing:-4px;line-height:1.04;font-weight:500}
+.hero-copy{max-width:540px;font-size:16px;line-height:1.85;color:#c0beb3}
+.hero-orbit{display:none}
+.eyebrow{letter-spacing:1.35px;font-size:10px;color:#a9a99c}
+.status-dot{background:#d1dc9b;box-shadow:none}
+.button{border-radius:2px}
+.button-primary{background:#d1dc9b}
+.button-primary:hover{background:#e0e8b8}
+.nav-cta{border-radius:2px}
+.work-section,.about-section{background:#191a15}
+.section-heading{align-items:start}
+.section-heading h2,.section h2{font-weight:500;letter-spacing:-2.4px}
+.section-heading p{max-width:270px;line-height:1.8}
+.project-card{background:#1d1e19;border:1px solid #e8e2d51c;margin-bottom:22px}
+.project-visual{background:#292b22}
+.project-info{padding:clamp(26px,4vw,48px)}
+.project-info h3{font-weight:500;letter-spacing:-1px}
+.project-info p,.service p,.about-copy p,.contact-section>p{font-size:14px;line-height:1.85;color:#b8b6aa}
+.project-meta{letter-spacing:.8px}
+.tag-list span{border-radius:2px;color:#d0cec2}
+.project-link{color:#d1dc9b}
+.service{border-top:1px solid #e8e2d52c;padding-top:24px}
+.service-number{color:#d1dc9b}
+.service h3{font-weight:500;letter-spacing:-.4px}
+.about-section{border-top:1px solid #e8e2d50d;border-bottom:1px solid #e8e2d50d}
+.about-symbol{font-weight:500;color:#414333}
+.about-symbol span{color:#d1dc9b}
+.signature{font-weight:500}
+.contact-section{padding-top:105px;padding-bottom:110px}
+.contact-section h2{font-weight:500;letter-spacing:-3px}
+.contact-actions .button{min-width:130px}
+.button-outline{border-radius:2px;border-color:#e8e2d55c}
+.contact-handle{letter-spacing:.4px}
+footer{border-top-color:#e8e2d51c}
+footer .brand-mark{background:#d1dc9b}
+@media(max-width:700px){
+ .hero{min-height:570px;padding-top:90px;padding-bottom:75px}
+ .hero h1{letter-spacing:-2.4px;line-height:1.08}
+ .hero-copy{font-size:15px}
+ .section{padding:72px 7%}
+ .project-info{padding:27px 23px}
+ .section-heading h2,.section h2{letter-spacing:-1.7px}
+ .contact-section h2{letter-spacing:-2px}
+}
