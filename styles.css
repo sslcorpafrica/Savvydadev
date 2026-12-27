@@ -21,3 +21,5 @@
 .drive-files small{display:block;font-size:8px;color:#51594f;margin-top:5px;}
 .tdrive-visual .visual-tag{background:#10110fd9;padding:8px 11px;border:1px solid #ffffff24;border-radius:3px;}
 @media(max-width:700px){.drive-window{min-height:190px;grid-template-columns:94px 1fr}.drive-content{padding:18px 12px}.drive-sidebar{padding:16px 9px}}
+
+.contact-icon-link{gap:11px}.contact-icon-link i{font-size:17px;line-height:1}.contact-icon-link .fa-whatsapp{font-size:19px}
