@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://savvydadev.pages.dev/sitemap.xml
