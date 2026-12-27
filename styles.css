@@ -5,3 +5,19 @@
 .quotespace-screenshot{display:block;width:100%;height:100%;min-height:350px;object-fit:cover;object-position:top center;}
 .project-visual .visual-tag{background:#10110fd9;padding:8px 11px;border:1px solid #ffffff24;border-radius:3px;}
 @media(max-width:700px){.project-visual.quotespace-visual{min-height:260px;}.quotespace-screenshot{min-height:260px;}}
+
+/* T-Drive project preview */
+.tdrive-visual{background:radial-gradient(circle at 70% 30%,#31433a 0,#1b2923 55%,#17201c 100%);}
+.drive-window{width:min(92%,470px);min-height:220px;margin-top:32px;background:#f2f3ee;color:#252a25;border-radius:9px;display:grid;grid-template-columns:112px 1fr;overflow:hidden;box-shadow:0 22px 55px #0007;font-family:"DM Sans",sans-serif;}
+.drive-sidebar{background:#e7eae2;padding:20px 12px;display:flex;flex-direction:column;gap:14px;font-size:10px;color:#697167;}
+.drive-sidebar b{font-size:13px;color:#273329;margin-bottom:8px;}
+.drive-sidebar span{padding:6px 8px;border-radius:4px;}
+.drive-sidebar .active{background:#d5e5d1;color:#285a3c;font-weight:700;}
+.drive-content{padding:23px 18px;}
+.drive-heading{font:600 17px "Space Grotesk",sans-serif;color:#26332b;}
+.drive-subheading{font-size:7px;letter-spacing:1px;color:#899287;margin-top:6px;}
+.drive-files{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:22px;}
+.drive-files span{background:#fff;border:1px solid #e5e8e1;border-radius:6px;padding:12px 9px;color:#4a7657;font-size:17px;}
+.drive-files small{display:block;font-size:8px;color:#51594f;margin-top:5px;}
+.tdrive-visual .visual-tag{background:#10110fd9;padding:8px 11px;border:1px solid #ffffff24;border-radius:3px;}
+@media(max-width:700px){.drive-window{min-height:190px;grid-template-columns:94px 1fr}.drive-content{padding:18px 12px}.drive-sidebar{padding:16px 9px}}
